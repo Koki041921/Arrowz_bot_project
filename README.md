@@ -50,3 +50,29 @@ LINEで動くアローズジムのトレーニング提案チャットボット�
 - 医療的な診断はしません
 - 痛みやケガがある場合は注意喚起を優先
 - アローズジムの特徴（スポーツ科学、測定、個別性）を自然に取り入れます
+
+## LLM provider
+
+OpenAI を使う場合:
+
+```
+LLM_PROVIDER=openai
+OPENAI_API_KEY=your_api_key
+OPENAI_MODEL=gpt-3.5-turbo
+```
+
+Ollama の `gemma3:12b` を使う場合:
+
+```
+LLM_PROVIDER=ollama
+OLLAMA_BASE_URL=http://localhost:11434
+OLLAMA_MODEL=gemma3:12b
+OLLAMA_TIMEOUT=120
+```
+
+事前に Ollama を起動し、モデルを用意してください。
+
+```
+ollama pull gemma3:12b
+ollama run gemma3:12b
+```
